@@ -1,6 +1,3 @@
-Welcome to the opFileManagePlugin wiki!
-
-## How to install
 <pre>
 $ php symfony opPlugin:install opFileManagePlugin -r 0.8.7
 $ php symfony openpne:migrate --target=opFileManagePlugin
@@ -16,7 +13,3 @@ $ mysql -uroot $dbname -p -e "INSERT INTO sns_config (name, value) VALUES ('opFi
 $ php symfony openpne:migrate --target=opFileManagedPlugin
 $ php symfony plugin:publish-assets
 </pre>
-
-## How to use
-管理画面>プラグイン設定>opFileManagePluginの設定画面からプライベートフォルダ・コミュニティフォルダを利用するかどうか選択できます。
-コミュニティで共有したい場合は Use community directory の Use にチェックを入れて保存してください。
