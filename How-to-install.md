@@ -1,5 +1,5 @@
 <pre>
-$ php symfony opPlugin:install opFileManagePlugin -r 0.8.8
+$ php symfony opPlugin:install opFileManagePlugin -r 0.9.1
 $ php symfony openpne:migrate --target=opFileManagePlugin
 </pre>
 manual install
@@ -7,7 +7,7 @@ manual install
 $ cd $openpne_dir/plugins
 $ git clone https://github.com/amashigeseiji/opFileManagePlugin.git
 $ cd opFileManagePlugin
-$ git checkout 0.8.8
+$ git checkout 0.9.1
 $ cd ../../
 $ mysql -uroot $dbname -p -e "INSERT INTO sns_config (name, value) VALUES ('opFileManagePlugin_needs_data_load', '1');"
 $ php symfony openpne:migrate --target=opFileManagedPlugin
