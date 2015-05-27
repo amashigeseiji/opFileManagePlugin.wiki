@@ -7,21 +7,21 @@
 管理画面>ナビゲーション設定 から設定可能です。  
 * グローバルナビゲーション  
   * 公開ファイル  
-ナビゲーション設定>secure global 欄の url が @file_index  
+`ナビゲーション設定>secure global` 欄の url が `@file_index`  
   →SNS全体での公開ファイル一覧ページへのリンク  
 * ローカルナビゲーション  
   * マイフォルダ  
-ナビゲーション設定>default 欄の url が @drectory_list  
+`ナビゲーション設定>default` 欄の url が `@drectory_list`  
   →自分の公開フォルダ一覧ページへのリンク  
   * 他のユーザーページでの「フォルダ」「ファイル」  
-フォルダ: ナビゲーション設定>friend 欄の url が @directory_list_member  
+フォルダ: `ナビゲーション設定>friend` 欄の url が `@directory_list_member`  
   →そのメンバーの公開フォルダ一覧ページへのリンク  
-ファイル: ナビゲーション設定>friend 欄の url が @file_list_member  
+ファイル: `ナビゲーション設定>friend` 欄の url が `@file_list_member`  
   →そのメンバーの公開ファイル一覧ページへのリンク  
   * コミュニティページでの「フォルダ」「ファイル」  
-フォルダ: ナビゲーション設定>community 欄の url が directory/listCommunity  
+フォルダ: `ナビゲーション設定>community` 欄の url が `directory/listCommunity`  
   →そのコミュニティ内でのフォルダ一覧ページへのリンク  
-ファイル: ナビゲーション設定>community 欄の url が file/listCommunity  
+ファイル: `ナビゲーション設定>community` 欄の url が `file/listCommunity`  
   →そのコミュニティ内でのファイル一覧ページへのリンク  
 
 * 管理画面>プラグイン設定>opFileManagePlugin の設定リンクから、「プライベートフォルダを使用する」「コミュニティ共有フォルダを使用する」「公開フォルダを使用する」を設定を変更した場合、自動的にナビ設定を変更します。  
